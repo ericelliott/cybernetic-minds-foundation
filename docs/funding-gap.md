@@ -1,6 +1,6 @@
 # The funding gap
 
-Source: AISafety.fund 2026 estimates, summarised by Lens Academy.
+Source: AISafety.fund 2026 estimates, summarised by [Lens Academy](https://lensacademy.org/module/c-acc-m5-lvl1/m5-1-organisational-landscape).
 Figures researched Dec 28, 2026.
 
 ## The headline numbers
@@ -42,4 +42,4 @@ mega-philanthropy, balance-sheet risk money (insurers, banks), future AI
 IPO wealth, and governments. The Foundation's $1B target is sized against
 this gap, to be raised largely from outside the current pool.
 
-![AI investment, 2026 — linear scale](../assets/ai-investment-2026.jpg)
+![AI investment, 2026, linear scale](../assets/ai-investment-2026.jpg)
