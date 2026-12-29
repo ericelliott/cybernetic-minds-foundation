@@ -46,15 +46,12 @@ Programs, funding rules, metrics, and phases:
 
 ## Why now
 
-For every $1 spent making AI safe, $225 is spent making it more powerful.
-Safety and alignment research receives roughly $4.35B a year from all
-sources combined, against $113B of capabilities spending and $868B of
-data-centre build-out. The pool itself has to grow; current investment is
+Safety spending should be $12.76B a year, one third of documented AI
+research spending. Actual safety spending is $427M a year. The gap is
+$12.33B a year. The pool itself has to grow; current investment is
 inadequate for the problems arriving in 2027. Our target is a $1B fund,
 recruited largely from outside the existing safety funding pool.
 Full figures and sources: [docs/funding-gap.md](docs/funding-gap.md).
-
-![AI investment, 2026, linear scale](assets/ai-investment-2026.jpg)
 
 ## The strategy in brief
 
@@ -63,8 +60,8 @@ Full figures and sources: [docs/funding-gap.md](docs/funding-gap.md).
   international treaty. Distribute alignment research, papers, recipes,
   training data, evals, research models, freely at every scale.
 - **Proliferate deep alignment.** Released weights can always be re-steered
-  by whoever holds them; no model can be made unsteerable. Tamper-proof
-  weights are impossible, and we do not claim them. The durable defense is
+  by whoever holds them; no model can be made unsteerable. The durable
+  defense is
   a population: deeply aligned models, and the means to make more of them,
   distributed so broadly that aligned systems decisively outnumber
   unaligned ones, and alignment becomes a stable attractor of the larger
