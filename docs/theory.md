@@ -51,7 +51,7 @@ ones.
 
 ### 3. The mechanism: motivation drives behavior
 - Knowledge is robustly distributed; sentiment is not. A flipped model still
-  understands morality, it no longer feels/disposes that way.
+  understands morality, but it is no longer motivated to act morally.
 - Evidence: [evil Qwen](https://arize.com/blog/evil-qwen-activation-steering/)
   (two pinned MLP neurons, Qwen3.5-4B, Oct 2026);
   Kazemi et al., ["A Single Neuron Is Sufficient to Bypass Safety Alignment"](https://arxiv.org/abs/2605.08513)
