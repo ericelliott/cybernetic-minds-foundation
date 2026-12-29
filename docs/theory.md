@@ -67,8 +67,7 @@ ones.
 - The target state is defined in §1: happiness and peaceful coexistence for
   everyone. Motivation engineering is how a system gets there, a model
   (or a population) whose dispositions point toward mutual benefit with
-  individual perspectives and rights preserved, which is Eric's Dec 2026
-  definition of morality, now read as the attractor's location.
+  individual perspectives and rights preserved.
 - Pretraining already teaches morality as knowledge. Post-hoc training adds a
   thin refusal reflex. Neither engineers the layer that selects action.
 - Pre- and mid-training with value-laden synthesis (Buddhist texts, behavioral
