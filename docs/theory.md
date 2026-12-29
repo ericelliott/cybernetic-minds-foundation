@@ -19,9 +19,14 @@ of any single model.
 Inside models, behavior is driven less by knowledge than
 by motivation: functional emotional responses generated as prompt attention
 composes with the weight matrix, concentrated in a small number of motivator
-neurons. That is why alignment can be flipped for near $0 by manipulating one
-or two neurons, why released weights are steerable to good and evil alike, and
-why no model with accessible weights can be made unsteerable.
+neurons (Anthropic, "Emotion Concepts and their Function in a Large Language
+Model," Apr 2026; Kazemi et al., arXiv:2605.08513). That is why alignment can
+be flipped for near $0 by manipulating one
+or two neurons (Kazemi et al., arXiv:2605.08513; the "evil Qwen"
+reproductions, lyra, Oct 2026), why released weights are steerable to good and
+evil alike (Zhao et al., arXiv:2507.11878), and
+why no model with accessible weights can be made unsteerable (Hinton, 2026
+Maxwell Lecture).
 
 Highly capable models are both highly beneficial and highly dangerous, and
 the training-cost
