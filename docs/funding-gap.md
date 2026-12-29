@@ -36,6 +36,11 @@ Capabilities spending, 2025:
 
 Total documented research spending: $25.95B. Safety share: 1.65%.
 
+Lab safety spending is not counted in this accounting. No lab discloses it.
+Most of it is refusal training and legal compliance. Refusal training is not
+alignment under our definition: alignment is happiness and peaceful
+coexistence for everyone.
+
 ## The gap
 
 - Should be spent: $12.76B per year
