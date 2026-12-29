@@ -1,45 +1,62 @@
-# The funding gap
+# AI safety and capabilities spending, 2025
 
-Source: AISafety.fund 2026 estimates, summarised by [Lens Academy](https://lensacademy.org/module/c-acc-m5-lvl1/m5-1-organisational-landscape).
-Figures researched Dec 28, 2026.
+All figures come from primary sources. The full accounting is in
+`data/funding-accounting.sqlite`. Data-center construction and GPU purchases
+are not counted. Only model engineering and training costs are counted.
 
-## The headline numbers
+## Safety spending
 
-| Category | 2026 estimate | Multiple of safety |
+| Source | Amount | What it funds |
 |---|---|---|
-| Safety & alignment (all sources) | $4.35B | 1× |
-| Capabilities spending (AI companies) | $113B | 26× |
-| Data-centre build-out | $868B | 200× |
-| Capabilities + build-out | ~$981B | ~225× |
+| Coefficient Giving | $157M | Technical AI safety grants |
+| Longview Philanthropy | $60M | AI safety grants |
+| Survival and Flourishing Fund | $35M | AI safety grants |
+| Transformative AI Fund | $1.2M | AI safety grants |
+| UK AI Security Institute | $87.1M (£66M) | Government model evaluation and safety research |
+| Japan AI Safety Institute | $58.8M (¥8.8B) | Government model evaluation and safety research |
+| US CAISI | $10M | Government model evaluation and standards |
+| Canada, Korea, and Australia safety institutes | $18.3M | Government model evaluation and safety research |
+| **Total** | **$427M** | |
 
-For every $1 spent making AI safe, $225 is spent making it more powerful.
+Coefficient Giving also reported $351M in total AI safety, security, and
+field-building commitments for 2025. Counted that way, the safety total is
+$621M.
 
-## Where the safety money comes from
+No AI lab discloses its internal safety spending. Anthropic reported in
+September 2026 that safety work used about 6% of its AI research compute.
 
-| Source | Amount |
-|---|---|
-| Frontier labs (internal) | $2.1B |
-| Philanthropy | $1.5B |
-| Governments | $0.35B |
-| Academia / other | ~$0.4B |
+## Capabilities spending
 
-Notes:
+| Source | Amount | What it funds |
+|---|---|---|
+| OpenAI | $19.18B | Total research and development, 2025 |
+| Anthropic | $6.34B | Total research and development, 2025 |
+| **Total** | **$25.52B** | |
 
-- On a narrower research-only count, safety research runs $700M–$1.25B per
-  year against $100B+ of capabilities spending.
-- Identifiable philanthropic safety funding in 2024 was roughly $189M.
-  More than half of philanthropic AI safety funding flows from a single
-  source (Good Ventures, via Coefficient Giving, formerly Open
-  Philanthropy).
-- Government institutes are small next to the problem: UK AISI at roughly
-  £66M/year; US CAISI at up to $10M for FY2026.
+These are two companies. Google, Meta, Microsoft, xAI, and the Chinese labs do
+not separate model engineering and training costs in their public filings, so
+they are not counted. Anthropic spent $9.74B on research and development in
+the first half of 2026.
 
-## The implication
+## Total and gap
 
-The existing pool cannot be re-divided into adequacy. The pool itself must
-grow, from sources that are not yet funding safety at scale: adjacent
-mega-philanthropy, balance-sheet risk money (insurers, banks), future AI
-IPO wealth, and governments. The Foundation's $1B target is sized against
-this gap, to be raised largely from outside the current pool.
+- Total documented research spending: $25.95B
+- Safety share: 1.65%
+- Recommended safety share: one third of research spending
+- Required safety spending at one third: $12.76B per year
+- Gap: $12.33B per year
+- Five-year gap: about $62B
 
-![AI investment, 2026, linear scale](../assets/ai-investment-2026.jpg)
+The gap is a minimum. The capabilities total counts two companies out of the
+whole industry.
+
+## Sources
+
+- Bengio, Hinton, Russell, and others, "Managing extreme AI risks amid rapid progress," *Science*, 2024. The one-third recommendation. https://www.science.org/doi/abs/10.1126/science.adn0117
+- IDAIS Ditchley Statement, 2023. The one-third minimum for developers and governments. https://aima.cs.berkeley.edu/~russell/papers/IDAIS23-Ditchley-Statement.pdf
+- UK DSIT, Research and Development Allocations for 2025/2026. UK AI Security Institute, £66M. https://www.gov.uk/government/publications/dsit-research-and-development-rd-allocations-for-20252026/dsit-research-and-development-rd-allocations-for-20252026
+- Coefficient Giving annual letter and September 2026 update. Technical safety grants of $157M in 2025; total commitments of $351M. https://ai-industry-reviews.com/research/ai-safety-research-funding-statistics-2026/
+- Manifund, AI Safety Funder Bulletin, December 2026. Longview, Survival and Flourishing Fund, and Transformative AI Fund totals. https://manifund.org/ais-funder-bulletin
+- R&D World. Anthropic S-1 research and development figures and OpenAI audited research and development figures. https://www.rdworldonline.com/
+- Epoch AI, ML Models dataset. Training costs for published models. https://epoch.ai/data/all_ai_models.csv
+- Epoch AI, "Final training runs account for a minority of R&D compute spending." https://epoch.ai/gradient-updates/r-and-d-vs-training-compute
