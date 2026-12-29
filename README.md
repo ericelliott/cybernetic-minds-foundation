@@ -63,8 +63,8 @@ Full figures and sources: [docs/funding-gap.md](docs/funding-gap.md).
   international treaty. Distribute alignment research, papers, recipes,
   training data, evals, research models, freely at every scale.
 - **Proliferate deep alignment.** Released weights can always be re-steered
-  by whoever holds them; no model can be made unsteerable. Tamper-proof
-  weights are impossible, and we do not claim them. The durable defense is
+  by whoever holds them; no model can be made unsteerable. The durable
+  defense is
   a population: deeply aligned models, and the means to make more of them,
   distributed so broadly that aligned systems decisively outnumber
   unaligned ones, and alignment becomes a stable attractor of the larger

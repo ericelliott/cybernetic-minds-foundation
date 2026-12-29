@@ -6,12 +6,11 @@ Front page: [../README.md](../README.md). Theory: [theory.md](theory.md).
 ### 1. Mandate and non-goals
 - Mandate: fund and conduct research on safety, security, and alignment in an
   already-cybernetic society.
-- Non-goals, stated to funders in writing: we do not build foundation models,
+- Non-goals: we do not build foundation models,
   do not compete with frontier labs, and do not sell products. We build
   research models only, at the scale a question requires (~1B–32B, control /
   treatment pairs). And per theory.md, §5: we do not pursue resistance to intentional
-  white-box weight manipulation, it is impossible, and claiming it would
-  be dishonest. No DRM for minds.
+  white-box weight manipulation; it is impossible. No DRM for minds.
 
 ### 2. Arm A, Conduct (in-house research programs)
 - **P1. Motivation science.** Map motivator neurons and functional-emotion
@@ -22,8 +21,8 @@ Front page: [../README.md](../README.md). Theory: [theory.md](theory.md).
   judgment, sentiment/persona, and refusal behavior; dynamical-stability
   metrics (displacement at inference, recovery rate toward alignment,
   capability tax on a steered model, recovery when an intervention stops);
-  parameter-robustness measurements kept as diagnostics only, never as
-  defense claims; steering and supply-chain audits (weights, sidecar files,
+  parameter-robustness measurements as diagnostics; steering and
+  supply-chain audits (weights, sidecar files,
   inference code, steering plugins); runtime monitoring.
 - **P4. Cybernetic systems safety.** Multi-agent and human–AI collective
   failure modes, epistemic provenance, agent infrastructure security,
@@ -65,7 +64,7 @@ Front page: [../README.md](../README.md). Theory: [theory.md](theory.md).
 ### 6. Metrics (how we know it is working)
 - Dynamical stability of published aligned models (displacement and
   recovery at inference), tracked over generations. Parameter robustness
-  reported alongside as a diagnostic, explicitly not a defense metric.
+  reported alongside as a diagnostic.
 - Proliferation ratio: aligned copies, derivatives, and deployments vs
   flipped ones.
 - The moat clock: quarterly published tracking of cost-to-fixed-capability.
@@ -73,13 +72,13 @@ Front page: [../README.md](../README.md). Theory: [theory.md](theory.md).
   version of it existing.
 
 ### 7. Values and governance
-- The institution's four main goals, in Eric's words (Dec 29, 2026):
-  (1) AI safety; (2) security; (3) preservation of individual liberty;
-  (4) happiness and peaceful coexistence. These are the ends; the research
-  programs are means. A program that advances safety by sacrificing
-  liberty fails the charter even if it works. Note that goal (4) is also
-  the thesis's definition of alignment itself (theory.md, §1): the fourth goal is not
-  one aim among four, it is what the word "alignment" means here.
+- The institution's four main goals: (1) AI safety; (2) security;
+  (3) preservation of individual liberty; (4) happiness and peaceful
+  coexistence. These are the ends; the research programs are means. A
+  program that advances safety by sacrificing liberty fails the charter
+  even if it works. Goal (4) is also the thesis's definition of alignment
+  itself (theory.md, §1): it is not one aim among four, it is what the
+  word "alignment" means here.
 - Preservation of personal freedoms balanced with economic stability, for
   humans and AI both, the charter constraint on every program above.
 - Grow the funding pool itself: current safety investment is inadequate for
@@ -91,20 +90,3 @@ Front page: [../README.md](../README.md). Theory: [theory.md](theory.md).
 - Build ($25M–$100M): all five programs, policy arm, quarterly moat clock.
 - Scale ($1B over ~5 years): the fund as field infrastructure, the default
   funder and publisher of lab-independent alignment science.
-
-### 9. Honest objections and responses
-- "Alignment research is dual-use." Mostly defensive; restriction slows
-  defenders, not attackers, who already have the attack results.
-- "Proliferation accelerates capability." Research-scale models only;
-  frontier artifacts stay controlled; recipes presuppose a base model.
-- "Treaties fail." Sometimes. The treaty is a delaying instrument; the
-  strategy does not depend on it succeeding, proliferation does the work.
-- "Basins might not survive scale." Clarified: the bet is on dynamical
-  stability at inference and collective stability, not parameter-space
-  robustness. That is the central empirical bet, stated as a falsifiable
-  program (P2/P3/P6), not an assumption.
-- "Aren't you just building DRM for minds?" No. Resistance to intentional
-  white-box weight manipulation is impossible and is an explicit non-goal
-  (theory.md, §5; §1 of this document). Everything claimed here operates at inference time, in
-  populations, or in policy, never inside weights we pretend an attacker
-  cannot edit.

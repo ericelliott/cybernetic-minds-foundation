@@ -11,7 +11,7 @@ strategy, scale, and the naming criterion.
 - No foundation models. Research models only, at the scale a question
   requires (~1B-32B, control/treatment pairs).
 - No DRM for minds. Resistance to intentional white-box weight
-  manipulation is impossible and is never claimed. All claims operate at
+  manipulation is impossible. All claims operate at
   inference time (dynamical stability), in populations (proliferation),
   or in policy.
 - No competing with frontier labs; no products.
