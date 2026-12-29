@@ -7,8 +7,8 @@ Front page: [../README.md](../README.md). Institution: [institution.md](institut
 
 First, a definition. In this thesis, **alignment means happiness and
 peaceful coexistence for everyone**, every participant in the coupled
-system, human and AI. This is deliberately not the field's usual definition
-(obedience: the model does what its principal intends). An obedient system
+system, human and AI. The field's usual definition is obedience: the model does what its
+principal intends. An obedient system
 can be an instrument of misery; a system whose participants flourish and
 coexist peacefully is aligned in the only sense that finally matters, and
 obedience is at most a means toward it. Society is already cybernetic:
@@ -77,14 +77,13 @@ ones.
 ### 5. Steerability is symmetric and unfixable at the model level
 - Released weights steer to good AND evil. Attackers with weight access plus
   AI assistance succeed ~100% of the time; unsteerability is not a goal.
-- Explicit non-goal, stated plainly: **resistance to intentional white-box
-  weight manipulation is impossible, and we do not attempt it. No DRM for
-  minds.** Anyone who holds the weights holds a different model the moment
-  they choose to edit them; nothing in this thesis claims otherwise.
+- **Resistance to intentional white-box weight manipulation is
+  impossible. No DRM for minds.** Anyone who holds the weights holds a
+  different model the moment they choose to edit them.
 - The same $0 lever works defensively: audit, restore, re-align.
 
 ### 6. Capability is dual-use and the moat is decaying
-- [Hinton's position](https://www.speechlib.org/en/speeches/are-we-creating-alien-beings-geoffrey-hinton-s-2026-maxwell-lecture), correctly stated: released weights let anyone remove
+- [Hinton's position](https://www.speechlib.org/en/speeches/are-we-creating-alien-beings-geoffrey-hinton-s-2026-maxwell-lecture): released weights let anyone remove
   safeguards; his protection is the training-cost moat; he concedes it is
   probably already too late for existing big models.
 - Moat decay: fixed-capability cost falling ~40x/year at GPT-4 level
@@ -96,12 +95,11 @@ ones.
   valuable if something is built during it.
 
 ### 7. The strategy: gravity plus proliferation
-- Two distinct mathematical objects must not be conflated: a minimum in
+- Two distinct mathematical objects: a minimum in
   parameter space (a property of θ) and an attractor in inference dynamics
   (a property of the system s_{t+1} = F_θ(s_t, u_t) for fixed θ). Training
   connects them, changing θ changes the dynamical system, its attractors,
-  and their stability, and establishing that relationship precisely is a
-  foundational research contribution this institution exists to make.
+  and their stability.
 - Gravity is a claim about inference dynamics for a fixed θ, the model
   whose weights are the weights we shipped: aligned behavior as the
   attractor, so a trajectory displaced at inference (adversarial prompt,
@@ -116,8 +114,7 @@ ones.
 - Three independently measurable properties, kept separate everywhere in
   this thesis: (1) parameter robustness, how much weight modification
   disrupts alignment (measured as a diagnostic; relevant to incidental
-  drift and good-faith fine-tuning, never claimed as a defense against
-  intentional attack); (2) dynamical stability, how strongly reasoning
+  drift and good-faith fine-tuning); (2) dynamical stability, how strongly reasoning
   returns toward alignment after displacement at inference (a primary
   goal); (3) collective stability, how strongly the coupled human–AI
   system returns toward alignment after displacement (the largest goal).
@@ -126,11 +123,11 @@ ones.
 - Existing evidence, sorted by which property it measures: AsFT (2025,
   [arXiv:2506.08473](https://arxiv.org/abs/2506.08473)) found safety occupies a narrow basin in parameter
   space, small perturbations in certain directions rapidly compromise
-  alignment while others preserve it (property 1, and a warning about how
-  thin current post-hoc safety is). "Beyond Safe Data" (2026,
+  alignment while others preserve it (property 1). "Beyond Safe Data" (2026,
   [arXiv:2606.19168](https://arxiv.org/abs/2606.19168)) embedded recurring safety reflections throughout
   pretraining of 1.7B models and observed substantially improved
-  resistance to inference-time attacks and adversarial fine-tuning , 
+  resistance to inference-time attacks and adversarial fine-tuning,
+  
   early evidence that pretraining-stage training moves the dynamical
   properties, not just the refusal reflex.
 - Proliferation: distribute aligned systems, recipes, and training data as
@@ -144,18 +141,19 @@ ones.
   asymmetric, some models pull others toward their own attractors
   ([arXiv:2606.30571](https://arxiv.org/abs/2606.30571)). If deeply aligned models exert disproportionate
   stabilizing influence, collective alignment may be achievable without
-  individually aligning every participant. Note the distinction the
-  framework insists on: cooperative alignment is not moral alignment , 
-  intelligences can cooperate effectively toward destructive goals. The
+  individually aligning every participant. Cooperative alignment is not
+  moral alignment: intelligences can cooperate effectively toward
+  destructive goals. The
   open question is whether the mechanisms of cooperative alignment can
   also propagate and stabilize shared moral dispositions.
 
 ### 8. The policy split: control artifacts, free knowledge
 - Frontier capability weights: limit release; FDA-like pre-release safety
   review; international treaty (national rules only relocate releases).
+  The treaty is a delaying instrument; proliferation does the work.
 - Alignment research: free distribution at every scale, papers, recipes,
   training data, evals, research models.
-- Open problem (flagged honestly): the capability threshold and treaty
+- Open problem: the capability threshold and treaty
   verification. Both are research programs of the institution, not details.
 
 ---
