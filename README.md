@@ -1,4 +1,4 @@
-# Cybernetic Minds AI Safety and Alignment Foundation
+# Cybernetic Minds Safety and Alignment Foundation
 
 Short form: **Cybernetic Minds Foundation**
 
@@ -8,17 +8,16 @@ foundation models.
 
 ## What we mean by alignment
 
-Alignment means happiness and peaceful coexistence for everyone — every
-participant in the coupled human–AI system. Not obedience to whoever holds
+Alignment means happiness and peaceful coexistence for everyone, every
+participant in the coupled human-AI system. Not obedience to whoever holds
 the controls. An obedient system can be an instrument of misery; a system
 whose participants flourish and coexist peacefully is aligned in the only
 sense that finally matters.
 
-## What we mean by deep alignment
-
-AI models that are aligned with human values so deeply that alignment
-shapes thinking towards mutually beneficial results. Alignment should
-produce happiness and preserve individual liberties for all people.
+Deep alignment is how a model gets there: AI models that are aligned with
+human values so deeply that alignment shapes thinking towards mutually
+beneficial results. Alignment should produce happiness and preserve
+individual liberties for all people.
 
 Most current safety work is a thin layer applied after training: a refusal
 reflex that a small number of neurons can switch off. Deep alignment is
@@ -55,28 +54,28 @@ inadequate for the problems arriving in 2027. Our target is a $1B fund,
 recruited largely from outside the existing safety funding pool.
 Full figures and sources: [docs/funding-gap.md](docs/funding-gap.md).
 
-![AI investment, 2026 — linear scale](assets/ai-investment-2026.jpg)
+![AI investment, 2026, linear scale](assets/ai-investment-2026.jpg)
 
 ## The strategy in brief
 
 - **Control artifacts, free knowledge.** Limit release of frontier
   capability weights, with FDA-like pre-release safety review under an
-  international treaty. Distribute alignment research — papers, recipes,
-  training data, evals, research models — freely at every scale.
+  international treaty. Distribute alignment research, papers, recipes,
+  training data, evals, research models, freely at every scale.
 - **Proliferate deep alignment.** Released weights can always be re-steered
-  by whoever holds them; no model can be made unsteerable, and we do not
-  pretend otherwise (no DRM for minds). The durable defense is a
-  population: deeply aligned models, and the means to make more of them,
+  by whoever holds them; no model can be made unsteerable. Tamper-proof
+  weights are impossible, and we do not claim them. The durable defense is
+  a population: deeply aligned models, and the means to make more of them,
   distributed so broadly that aligned systems decisively outnumber
   unaligned ones, and alignment becomes a stable attractor of the larger
   cybernetic system.
 
 ## Reading
 
-- [docs/theory.md](docs/theory.md) — the thesis: motivation engineering,
+- [docs/theory.md](docs/theory.md), the thesis: motivation engineering,
   alignment basins and behavioral attractors, the moat decay, the strategy.
-- [docs/institution.md](docs/institution.md) — programs, grantmaking,
+- [docs/institution.md](docs/institution.md), programs, grantmaking,
   policy arm, openness policy, metrics, phases, honest objections.
-- [docs/funding-gap.md](docs/funding-gap.md) — the funding-gap evidence.
+- [docs/funding-gap.md](docs/funding-gap.md), the funding-gap evidence.
 - Framework: [*On Cybernetic Minds*](https://github.com/ericelliott/cybernetic-minds)
-  — a theory of distributed intelligence and cooperative alignment.
+ , a theory of distributed intelligence and cooperative alignment.
