@@ -1,4 +1,4 @@
-# Cybernetic Minds Safety and Alignment Foundation
+# Cybernetic Minds AI Safety and Alignment Foundation
 
 Short form: **Cybernetic Minds Foundation**
 
