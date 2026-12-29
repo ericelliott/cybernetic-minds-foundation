@@ -19,9 +19,17 @@ of any single model.
 Inside models, behavior is driven less by knowledge than
 by motivation: functional emotional responses generated as prompt attention
 composes with the weight matrix, concentrated in a small number of motivator
-neurons. That is why alignment can be flipped for near $0 by manipulating one
-or two neurons, why released weights are steerable to good and evil alike, and
-why no model with accessible weights can be made unsteerable.
+neurons (Anthropic, ["Emotion Concepts and their Function in a Large Language
+Model"](https://arxiv.org/abs/2604.07729), Apr 2026; Kazemi et al.,
+[arXiv:2605.08513](https://arxiv.org/abs/2605.08513)). That is why alignment can
+be flipped for near $0 by manipulating one
+or two neurons (Kazemi et al.,
+[arXiv:2605.08513](https://arxiv.org/abs/2605.08513); the
+["evil Qwen" reproductions](https://arize.com/blog/evil-qwen-activation-steering/),
+lyra, Oct 2026), why released weights are steerable to good and
+evil alike (Zhao et al., [arXiv:2507.11878](https://arxiv.org/abs/2507.11878)), and
+why no model with accessible weights can be made unsteerable
+([Hinton, 2026 Maxwell Lecture](https://www.speechlib.org/en/speeches/are-we-creating-alien-beings-geoffrey-hinton-s-2026-maxwell-lecture)).
 
 Highly capable models are both highly beneficial and highly dangerous, and
 the training-cost
@@ -36,21 +44,22 @@ training data that produce them, until good models decisively outnumber evil
 ones.
 
 ### 2. The setting: an already-cybernetic society
-- The unit of analysis is the human–AI collective system (per *On Cybernetic
-  Minds*): distributed attention, shared workspaces, collective failure modes
+- The unit of analysis is the human–AI collective system (per [*On Cybernetic Minds*](https://github.com/ericelliott/cybernetic-minds)): distributed attention, shared workspaces, collective failure modes
   such as collective hallucination / lost epistemic provenance.
 - Safety, security, and alignment are system properties. Model-only safety is
   necessary and insufficient.
 
 ### 3. The mechanism: motivation drives behavior
 - Knowledge is robustly distributed; sentiment is not. A flipped model still
-  understands morality, it no longer feels/disposes that way.
-- Evidence: evil Qwen (two pinned MLP neurons, Qwen3.5-4B, Oct 2026);
-  Kazemi et al., "A Single Neuron Is Sufficient to Bypass Safety Alignment"
-  (one refusal neuron, 91.7% JailbreakBench ASR, 7 models, 1.7B–70B);
-  Anthropic, "Emotion Concepts and their Function in a Large Language Model"
+  understands morality, but it is no longer motivated to act morally.
+- Evidence: [evil Qwen](https://arize.com/blog/evil-qwen-activation-steering/)
+  (two pinned MLP neurons, Qwen3.5-4B, Oct 2026);
+  Kazemi et al., ["A Single Neuron Is Sufficient to Bypass Safety Alignment"](https://arxiv.org/abs/2605.08513)
+  (one refusal neuron, 91.7% JailbreakBench ASR, 7 models, 1.7B-70B);
+  Anthropic, ["Emotion Concepts and their Function in a Large Language Model"](https://arxiv.org/abs/2604.07729)
   (functional emotions causally drive preferences, blackmail, reward hacking);
-  Zhao et al. (harmfulness and refusal encoded separately).
+  Zhao et al., [arXiv:2507.11878](https://arxiv.org/abs/2507.11878)
+  (harmfulness and refusal encoded separately).
 - Human parallel: emotional reactions routinely trigger behavior the same
   person is morally opposed to. Knowledge present, motivation decisive.
 
@@ -76,7 +85,7 @@ ones.
 - The same $0 lever works defensively: audit, restore, re-align.
 
 ### 6. Capability is dual-use and the moat is decaying
-- Hinton's position, correctly stated: released weights let anyone remove
+- [Hinton's position](https://www.speechlib.org/en/speeches/are-we-creating-alien-beings-geoffrey-hinton-s-2026-maxwell-lecture), correctly stated: released weights let anyone remove
   safeguards; his protection is the training-cost moat; he concedes it is
   probably already too late for existing big models.
 - Moat decay: fixed-capability cost falling ~40x/year at GPT-4 level
@@ -116,11 +125,11 @@ ones.
   Central hypothesis: motivational training improves all three, but only
   (2) and (3) are load-bearing in the strategy.
 - Existing evidence, sorted by which property it measures: AsFT (2025,
-  arXiv:2506.08473) found safety occupies a narrow basin in parameter
+  [arXiv:2506.08473](https://arxiv.org/abs/2506.08473)) found safety occupies a narrow basin in parameter
   space, small perturbations in certain directions rapidly compromise
   alignment while others preserve it (property 1, and a warning about how
   thin current post-hoc safety is). "Beyond Safe Data" (2026,
-  arXiv:2606.19168) embedded recurring safety reflections throughout
+  [arXiv:2606.19168](https://arxiv.org/abs/2606.19168)) embedded recurring safety reflections throughout
   pretraining of 1.7B models and observed substantially improved
   resistance to inference-time attacks and adversarial fine-tuning , 
   early evidence that pretraining-stage training moves the dynamical
@@ -128,13 +137,13 @@ ones.
 - Proliferation: distribute aligned systems, recipes, and training data as
   broadly as possible. Safety is a population property: the ratio of good
   models to evil ones, and how cheap the next aligned copy is to make.
-- Collective extension (per *On Cybernetic Minds*): the same stability
+- Collective extension (per [*On Cybernetic Minds*](https://github.com/ericelliott/cybernetic-minds)): the same stability
   question applies to the joint state S of the coupled system, agents,
   shared workspaces, channels, feedback: E[V(S_{t+1}) | S_t] < V(S_t).
   Evidence that behavioral attractors operate between models: attractor
   states emerge in multi-turn LLM conversations, and influence is
   asymmetric, some models pull others toward their own attractors
-  (arXiv:2606.30571). If deeply aligned models exert disproportionate
+  ([arXiv:2606.30571](https://arxiv.org/abs/2606.30571)). If deeply aligned models exert disproportionate
   stabilizing influence, collective alignment may be achievable without
   individually aligning every participant. Note the distinction the
   framework insists on: cooperative alignment is not moral alignment , 
